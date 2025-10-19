@@ -1,0 +1,318 @@
+[
+  {
+    "Kursnummer": "WCE-201",
+    "Titel": "Web API med ASP.NET",
+    "LangdVeckor": 4,
+    "Startdatum": "2025-11-10T00:00:00",
+    "Slutdatum": "2025-12-05T00:00:00",
+    "Leverans": 1,
+    "Kategori": "Backend",
+    "Larare": {
+      "Kunskapsomrade": "Webb \u0026 .NET",
+      "AnsvarigaKurser": [
+        null,
+        {
+          "Kursnummer": "WCE-101",
+          "Titel": ".NET \u0026 C# Grund",
+          "LangdVeckor": 5,
+          "Startdatum": "2026-01-12T00:00:00",
+          "Slutdatum": "2026-02-13T00:00:00",
+          "Leverans": 0,
+          "Kategori": "Backend",
+          "Larare": null,
+          "Studenter": [],
+          "Installd": false
+        },
+        {
+          "Kursnummer": "11",
+          "Titel": "11",
+          "LangdVeckor": 4,
+          "Startdatum": "2025-11-18T00:00:00+01:00",
+          "Slutdatum": "2025-12-13T00:00:00+01:00",
+          "Leverans": 1,
+          "Kategori": "\u00D6vrigt",
+          "Larare": null,
+          "Studenter": [
+            {
+              "BokadeKurser": [
+                null
+              ],
+              "Fornamn": "a",
+              "Efternamn": "b",
+              "Telefon": "",
+              "Personnummer": "1",
+              "Adress": "",
+              "Postnummer": "",
+              "Ort": ""
+            }
+          ],
+          "Installd": false
+        },
+        {
+          "Kursnummer": "22",
+          "Titel": "22",
+          "LangdVeckor": 4,
+          "Startdatum": "2025-11-18T00:00:00+01:00",
+          "Slutdatum": "2025-12-13T00:00:00+01:00",
+          "Leverans": 1,
+          "Kategori": "\u00D6vrigt",
+          "Larare": null,
+          "Studenter": [],
+          "Installd": false
+        }
+      ],
+      "Fornamn": "Anna",
+      "Efternamn": "Lind",
+      "Telefon": "\u002B46-70-1112233",
+      "Personnummer": "750101-1234",
+      "Adress": "Kustv\u00E4gen 1",
+      "Postnummer": "41101",
+      "Ort": "G\u00F6teborg"
+    },
+    "Studenter": [],
+    "Installd": false
+  },
+  {
+    "Kursnummer": "WCE-101",
+    "Titel": ".NET \u0026 C# Grund",
+    "LangdVeckor": 5,
+    "Startdatum": "2026-01-12T00:00:00",
+    "Slutdatum": "2026-02-13T00:00:00",
+    "Leverans": 0,
+    "Kategori": "Backend",
+    "Larare": {
+      "Kunskapsomrade": "Webb \u0026 .NET",
+      "AnsvarigaKurser": [
+        {
+          "Kursnummer": "WCE-201",
+          "Titel": "Web API med ASP.NET",
+          "LangdVeckor": 4,
+          "Startdatum": "2025-11-10T00:00:00",
+          "Slutdatum": "2025-12-05T00:00:00",
+          "Leverans": 1,
+          "Kategori": "Backend",
+          "Larare": null,
+          "Studenter": [],
+          "Installd": false
+        },
+        null,
+        {
+          "Kursnummer": "11",
+          "Titel": "11",
+          "LangdVeckor": 4,
+          "Startdatum": "2025-11-18T00:00:00+01:00",
+          "Slutdatum": "2025-12-13T00:00:00+01:00",
+          "Leverans": 1,
+          "Kategori": "\u00D6vrigt",
+          "Larare": null,
+          "Studenter": [
+            {
+              "BokadeKurser": [
+                null
+              ],
+              "Fornamn": "a",
+              "Efternamn": "b",
+              "Telefon": "",
+              "Personnummer": "1",
+              "Adress": "",
+              "Postnummer": "",
+              "Ort": ""
+            }
+          ],
+          "Installd": false
+        },
+        {
+          "Kursnummer": "22",
+          "Titel": "22",
+          "LangdVeckor": 4,
+          "Startdatum": "2025-11-18T00:00:00+01:00",
+          "Slutdatum": "2025-12-13T00:00:00+01:00",
+          "Leverans": 1,
+          "Kategori": "\u00D6vrigt",
+          "Larare": null,
+          "Studenter": [],
+          "Installd": false
+        }
+      ],
+      "Fornamn": "Anna",
+      "Efternamn": "Lind",
+      "Telefon": "\u002B46-70-1112233",
+      "Personnummer": "750101-1234",
+      "Adress": "Kustv\u00E4gen 1",
+      "Postnummer": "41101",
+      "Ort": "G\u00F6teborg"
+    },
+    "Studenter": [],
+    "Installd": false
+  },
+  {
+    "Kursnummer": "WCE-310",
+    "Titel": "React \u0026 TypeScript",
+    "LangdVeckor": 4,
+    "Startdatum": "2025-12-01T00:00:00",
+    "Slutdatum": "2025-12-23T00:00:00",
+    "Leverans": 1,
+    "Kategori": "Frontend",
+    "Larare": {
+      "Kunskapsomrade": "Systemutveckling",
+      "AnsvarigaKurser": [
+        null
+      ],
+      "Fornamn": "Bo",
+      "Efternamn": "Sj\u00F6gren",
+      "Telefon": "\u002B46-70-5556677",
+      "Personnummer": "700202-5678",
+      "Adress": "Hamnall\u00E9n 5",
+      "Postnummer": "41102",
+      "Ort": "G\u00F6teborg"
+    },
+    "Studenter": [],
+    "Installd": false
+  },
+  {
+    "Kursnummer": "11",
+    "Titel": "11",
+    "LangdVeckor": 4,
+    "Startdatum": "2025-11-18T00:00:00+01:00",
+    "Slutdatum": "2025-12-13T00:00:00+01:00",
+    "Leverans": 1,
+    "Kategori": "\u00D6vrigt",
+    "Larare": {
+      "Kunskapsomrade": "Webb \u0026 .NET",
+      "AnsvarigaKurser": [
+        {
+          "Kursnummer": "WCE-201",
+          "Titel": "Web API med ASP.NET",
+          "LangdVeckor": 4,
+          "Startdatum": "2025-11-10T00:00:00",
+          "Slutdatum": "2025-12-05T00:00:00",
+          "Leverans": 1,
+          "Kategori": "Backend",
+          "Larare": null,
+          "Studenter": [],
+          "Installd": false
+        },
+        {
+          "Kursnummer": "WCE-101",
+          "Titel": ".NET \u0026 C# Grund",
+          "LangdVeckor": 5,
+          "Startdatum": "2026-01-12T00:00:00",
+          "Slutdatum": "2026-02-13T00:00:00",
+          "Leverans": 0,
+          "Kategori": "Backend",
+          "Larare": null,
+          "Studenter": [],
+          "Installd": false
+        },
+        null,
+        {
+          "Kursnummer": "22",
+          "Titel": "22",
+          "LangdVeckor": 4,
+          "Startdatum": "2025-11-18T00:00:00+01:00",
+          "Slutdatum": "2025-12-13T00:00:00+01:00",
+          "Leverans": 1,
+          "Kategori": "\u00D6vrigt",
+          "Larare": null,
+          "Studenter": [],
+          "Installd": false
+        }
+      ],
+      "Fornamn": "Anna",
+      "Efternamn": "Lind",
+      "Telefon": "\u002B46-70-1112233",
+      "Personnummer": "750101-1234",
+      "Adress": "Kustv\u00E4gen 1",
+      "Postnummer": "41101",
+      "Ort": "G\u00F6teborg"
+    },
+    "Studenter": [
+      {
+        "BokadeKurser": [
+          null
+        ],
+        "Fornamn": "a",
+        "Efternamn": "b",
+        "Telefon": "",
+        "Personnummer": "1",
+        "Adress": "",
+        "Postnummer": "",
+        "Ort": ""
+      }
+    ],
+    "Installd": false
+  },
+  {
+    "Kursnummer": "22",
+    "Titel": "22",
+    "LangdVeckor": 4,
+    "Startdatum": "2025-11-18T00:00:00+01:00",
+    "Slutdatum": "2025-12-13T00:00:00+01:00",
+    "Leverans": 1,
+    "Kategori": "\u00D6vrigt",
+    "Larare": {
+      "Kunskapsomrade": "Webb \u0026 .NET",
+      "AnsvarigaKurser": [
+        {
+          "Kursnummer": "WCE-201",
+          "Titel": "Web API med ASP.NET",
+          "LangdVeckor": 4,
+          "Startdatum": "2025-11-10T00:00:00",
+          "Slutdatum": "2025-12-05T00:00:00",
+          "Leverans": 1,
+          "Kategori": "Backend",
+          "Larare": null,
+          "Studenter": [],
+          "Installd": false
+        },
+        {
+          "Kursnummer": "WCE-101",
+          "Titel": ".NET \u0026 C# Grund",
+          "LangdVeckor": 5,
+          "Startdatum": "2026-01-12T00:00:00",
+          "Slutdatum": "2026-02-13T00:00:00",
+          "Leverans": 0,
+          "Kategori": "Backend",
+          "Larare": null,
+          "Studenter": [],
+          "Installd": false
+        },
+        {
+          "Kursnummer": "11",
+          "Titel": "11",
+          "LangdVeckor": 4,
+          "Startdatum": "2025-11-18T00:00:00+01:00",
+          "Slutdatum": "2025-12-13T00:00:00+01:00",
+          "Leverans": 1,
+          "Kategori": "\u00D6vrigt",
+          "Larare": null,
+          "Studenter": [
+            {
+              "BokadeKurser": [
+                null
+              ],
+              "Fornamn": "a",
+              "Efternamn": "b",
+              "Telefon": "",
+              "Personnummer": "1",
+              "Adress": "",
+              "Postnummer": "",
+              "Ort": ""
+            }
+          ],
+          "Installd": false
+        },
+        null
+      ],
+      "Fornamn": "Anna",
+      "Efternamn": "Lind",
+      "Telefon": "\u002B46-70-1112233",
+      "Personnummer": "750101-1234",
+      "Adress": "Kustv\u00E4gen 1",
+      "Postnummer": "41101",
+      "Ort": "G\u00F6teborg"
+    },
+    "Studenter": [],
+    "Installd": false
+  }
+]

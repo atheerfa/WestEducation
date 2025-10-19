@@ -1,0 +1,130 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\athee\\Documents\\SYS-25M-CSharp-Grund\\WestEducation\\WestEducation\\WestEducation.App\\WestEducation.App.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\athee\\Documents\\SYS-25M-CSharp-Grund\\WestEducation\\WestEducation\\WestEducation.App\\WestEducation.App.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\athee\\Documents\\SYS-25M-CSharp-Grund\\WestEducation\\WestEducation\\WestEducation.App\\WestEducation.App.csproj",
+        "projectName": "WestEducation.App",
+        "projectPath": "C:\\Users\\athee\\Documents\\SYS-25M-CSharp-Grund\\WestEducation\\WestEducation\\WestEducation.App\\WestEducation.App.csproj",
+        "packagesPath": "C:\\Users\\athee\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\athee\\Documents\\SYS-25M-CSharp-Grund\\WestEducation\\WestEducation\\WestEducation.App\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\athee\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\athee\\Documents\\SYS-25M-CSharp-Grund\\WestEducation\\WestEducation\\WestEducation.Domain\\WestEducation.Domain.csproj": {
+                "projectPath": "C:\\Users\\athee\\Documents\\SYS-25M-CSharp-Grund\\WestEducation\\WestEducation\\WestEducation.Domain\\WestEducation.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\athee\\Documents\\SYS-25M-CSharp-Grund\\WestEducation\\WestEducation\\WestEducation.Domain\\WestEducation.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\athee\\Documents\\SYS-25M-CSharp-Grund\\WestEducation\\WestEducation\\WestEducation.Domain\\WestEducation.Domain.csproj",
+        "projectName": "WestEducation.Domain",
+        "projectPath": "C:\\Users\\athee\\Documents\\SYS-25M-CSharp-Grund\\WestEducation\\WestEducation\\WestEducation.Domain\\WestEducation.Domain.csproj",
+        "packagesPath": "C:\\Users\\athee\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\athee\\Documents\\SYS-25M-CSharp-Grund\\WestEducation\\WestEducation\\WestEducation.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\athee\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
